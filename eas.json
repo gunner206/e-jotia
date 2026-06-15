@@ -1,0 +1,25 @@
+{
+  "cli": {
+    "version": ">= 5.9.1",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "preview": {
+      "ios": {
+        "simulator": false,
+        "buildArtifactPaths": ["*.ipa"]
+      },
+      "cache": {
+        "disabled": true
+      }
+    },
+    "preview-simulator": {
+      "ios": {
+        "simulator": true
+      },
+      "cache": {
+        "disabled": true
+      }
+    }
+  }
+}
